@@ -26,7 +26,7 @@ const QuestionSchema: Schema = new Schema({
   options: [{ type: String }],
   correctAnswer: { type: String },
   audioPrompt: { type: String },
-  timeLimit: { type: number, default: 60 },
+  timeLimit: { type: Number, default: 60 },
   scoreWeight: { type: Number, default: 1 }
 });
 
